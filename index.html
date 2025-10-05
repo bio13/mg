@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EEEP Comendador Miguel Gurgel | Página Principal</title>
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Maitree:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+
+  <!-- CSS PERSONALIZADO -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- NAVBAR RESPONSIVA COM HAMBURGUER -->
+  <nav class="navbar navbar-expand-lg fixed-top" style="background-color: var(--verde1); box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="./imgs/logo_mg.png" alt="Logo da Miguel Gurgel." class="img-fluid" id="logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="cursos.html">Cursos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="edital.html">Edital</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="contato.html">Contatos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container-fluid">
+    <!-- PAINEL INICIAL -->
+    <section class="position-relative" id="hero-section">
+      <div class="container-fluid" id="painel-bg"></div>
+      <div class="container-fluid" id="painel-overflow"></div>
+      <div id="painel-content" class="container-fluid position-relative d-flex align-items-center justify-content-center text-center text-white">
+        <div class="row w-100">
+          <div class="col-12">
+            <h1 class="title display-3 fw-bold mb-3">Venha fazer parte da Miguel Gurgel!</h1>
+            <p class="lead fs-2">Aprova, emprega e prepara para a vida</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO "SOBRE" -->
+    <section id="sobre" class="py-5 bg-light">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-md-10">
+            <div class="text-center mb-5">
+              <h2 class="h1 fw-bold text-dark mb-3"><i class="fa-solid fa-info-circle me-2" style="color: var(--verde1);"></i>Sobre Nós</h2>
+              <p class="lead text-muted">Descubra mais sobre nossa missão e valores.</p>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <p class="fs-5 text-dark mb-4">A EEEP Comendador Miguel Gurgel é uma Escola Estadual de Educação Profissional, parte da rede de ensino do Ceará, dedicada a oferecer uma formação completa para o futuro dos seus estudantes.</p>
+                <p class="fs-5 text-dark mb-4">Localizada em Fortaleza, no bairro Guajeru, nossa escola segue o modelo de Ensino Médio Integrado à Educação Profissional. Isso significa que, em três anos, o aluno não apenas conclui o Ensino Médio regular, mas também obtém um diploma de Técnico Profissional em uma área de sua escolha.</p>
+                <p class="fs-5 text-dark mb-0">Na EEEP Comendador Miguel Gurgel, acreditamos que a educação profissional é o caminho mais eficaz para transformar o futuro dos nossos jovens, dando a eles a base acadêmica sólida e a experiência técnica necessária para ingressar no ensino superior ou no mundo do trabalho.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÁREA DE DESTAQUES -->
+    <section class="container-fluid py-5" id="destaques">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="h1 fw-bold text-dark mb-3"><i class="fa-solid fa-star" style="color: var(--amarelo);"></i> Destaques MG!</h2>
+          <p class="lead text-muted">Fique por dentro de algumas das informações mais interessantes relacionadas à Miguel Gurgel.</p>
+        </div>
+        <div class="row g-4">
+
+          <!-- CARDS -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-lg border-0" style="border-radius: 15px; overflow: hidden;">
+              <div class="card-body d-flex flex-column p-4" style="background: linear-gradient(135deg, var(--branco), #f8f9fa);">
+                <i class="fa-solid fa-graduation-cap fa-3x mb-3" style="color: var(--verde1);"></i>
+                <h5 class="card-title fw-bold text-dark mb-3">Alunos Destaques</h5>
+                <p class="card-text text-muted flex-grow-1">Nossos estudantes brilham nos vestibulares com uma taxa de aprovação gigante. Parabéns!</p>
+                <a href="https://www.instagram.com/p/DOmIVM3CG11/" class="btn mt-auto" style="background-color: var(--verde1); color: var(--branco); border: none; border-radius: 8px; padding: 10px 20px; transition: all 0.3s ease;" target="_blank">Clique aqui para conferir <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-lg border-0" style="border-radius: 15px; overflow: hidden;">
+              <div class="card-body d-flex flex-column p-4" style="background: linear-gradient(135deg, var(--branco), #f8f9fa);">
+                <i class="fa-solid fa-calendar-check fa-3x mb-3" style="color: var(--azul);"></i>
+                <h5 class="card-title fw-bold text-dark mb-3">Feira de Conexões</h5>
+                <p class="card-text text-muted flex-grow-1">Participe da feira anual da Miguel Gurgel e descubra um pouco mais sobre cada curso que é ofertado!</p>
+                <a href="https://www.instagram.com/stories/highlights/18268119151235586/" class="btn mt-auto" style="background-color: var(--azul); color: var(--branco); border: none; border-radius: 8px; padding: 10px 20px; transition: all 0.3s ease;" target="_blank">Clique aqui para conferir <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-lg border-0" style="border-radius: 15px; overflow: hidden;">
+              <div class="card-body d-flex flex-column p-4" style="background: linear-gradient(135deg, var(--branco), #f8f9fa);">
+                <i class="fa-solid fa-trophy fa-3x mb-3" style="color: var(--amarelo);"></i>
+                <h5 class="card-title fw-bold text-dark mb-3">Esportes MG</h5>
+                <p class="card-text text-muted flex-grow-1">Anualmente a Miguel Gurgel organiza o tão esperado interclasse entre turmas. Aqui os alunos viram atletas!</p>
+                <a href="https://www.instagram.com/stories/highlights/18021370154409691/" class="btn mt-auto" style="background-color: var(--amarelo); color: var(--branco); border: none; border-radius: 8px; padding: 10px 20px; transition: all 0.3s ease;" target="_blank">Clique aqui para conferir <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-white py-4" style="background-color: var(--preto);">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-3">
+          <h5 class="fw-bold mb-3" style="color: var(--branco);"><i class="fa-solid fa-school me-2" style="color: var(--branco);"></i>EEEP Comendador Miguel Gurgel</h5>
+          <p class="text-light mb-0">R. José Baíma - Messejana, Fortaleza - CE.<br> Telefone: (85) 3101-2494.<br> Email: miguelgurgel@escola.ce.gov.br</p>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-3">
+          <h5 class="fw-bold mb-3" style="color: var(--branco);">Links Úteis</h5>
+          <ul class="list-unstyled">
+            <li><a href="cursos.html" class="text-light text-decoration-none" style="transition: color 0.3s ease;">Cursos</a></li>
+            <li><a href="edital.html" class="text-light text-decoration-none" style="transition: color 0.3s ease;">Editais</a></li>
+            <li><a href="contato.html" class="text-light text-decoration-none" style="transition: color 0.3s ease;">Contato</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12 mb-3">
+          <h5 class="fw-bold mb-3" style="color: var(--branco);">Siga-nos</h5>
+          <div class="mb-3">
+            <a href="https://www.facebook.com/eeepmiguelgurgel/?locale=pt_BR" class="text-light me-3" style="font-size: 1.5rem; transition: color 0.3s ease;" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/eeepmiguelgurgel/" class="text-light me-3" style="font-size: 1.5rem; transition: color 0.3s ease;" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@eeepcomendadormiguelgurgel6263/videos" class="text-light" style="font-size: 1.5rem; transition: color 0.3s ease;" target="_blank"><i class="fab fa-youtube"></i></a>
+          </div>
+          <p class="small" style="color: var(--branco);">&copy; 2026 EEEP Comendador Miguel Gurgel. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOTSTRAP -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
